@@ -4,4 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_malmo.mk
+    $(LOCAL_DIR)/ayaka_malmo.mk
