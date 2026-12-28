@@ -20,6 +20,10 @@ SM6375_RECOVERY_INIT := $(LOCAL_PATH)/recovery/init.recovery.qcom.rc
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/power/powerhint-blairpro.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
 
+# Boot animation
+TARGET_SCREEN_WIDTH := 1080
+TARGET_SCREEN_HEIGHT := 2400
+
 $(call inherit-product, device/motorola/sm6375-common/common.mk)
 
 # Setup dalvik vm configs.
