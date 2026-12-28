@@ -7,6 +7,6 @@
     <dimen name="physical_fingerprint_sensor_center_screen_location_x">540px</dimen>
     <dimen name="physical_fingerprint_sensor_center_screen_location_y">2154px</dimen>
 
-    <dimen name="keyguard_indication_margin_bottom">16dp</dimen>
+    <dimen name="keyguard_indication_margin_bottom">8dp</dimen>
     <item format="float" name="pixel_pitch" type="dimen">63.9</item>
 </resources>
