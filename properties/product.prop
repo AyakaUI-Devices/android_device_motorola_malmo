@@ -1,2 +1,6 @@
 # Radio
 ro.telephony.esim_slot_id=1
+
+# Gboard side padding for curved screen
+ro.com.google.ime.kb_pad_port_l=11
+ro.com.google.ime.kb_pad_port_r=11
